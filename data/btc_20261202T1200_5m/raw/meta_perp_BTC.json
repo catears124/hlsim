@@ -1,0 +1,1 @@
+{"success":true,"data":{"name":"BTC","sz_decimals":5,"max_leverage":40,"instrument_type":"perp","is_active":true},"meta":{"count":1,"request_id":"1e809c31-f406-4af9-b8b1-2cd5443ad926","symbol":"BTC","venue":"hyperliquid"}}
